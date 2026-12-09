@@ -1,0 +1,3 @@
+Q1: `needs: test` makes packaging wait for the test job; if either Python matrix test fails, the test job fails and `package` is skipped.
+Q2: Continuous Delivery keeps validated changes ready for a human release decision; Continuous Deployment automatically releases each validated change to production.
+Q3: GitHub Actions is a hosted CI service integrated with GitHub; Jenkins is a self-managed automation server, useful when a company needs on-premises control or custom integrations.
